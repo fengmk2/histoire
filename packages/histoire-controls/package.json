@@ -36,8 +36,8 @@
     "build:types": "vue-tsc --declaration --emitDeclarationOnly",
     "watch": "concurrently \"vite build --watch\" \"pnpm run build:types --watch\"",
     "watch:full": "concurrently \"vite build --watch\" \"pnpm run build:css --watch\" \"pnpm run build:types --watch\"",
-    "test": "vitest run",
-    "test:dev": "vitest"
+    "test": "vite test run",
+    "test:dev": "vite test"
   },
   "dependencies": {
     "@codemirror/commands": "^6.7.1",
@@ -65,8 +65,9 @@
     "tailwindcss": "catalog:",
     "typescript": "catalog:",
     "vite": "catalog:",
-    "vitest": "0.34.6",
+    "vitest": "catalog:",
     "vue": "^3.5.13",
-    "vue-tsc": "^2.1.10"
+    "vue-tsc": "^2.1.10",
+    "@voidzero-dev/vite-plus": "catalog:"
   }
 }

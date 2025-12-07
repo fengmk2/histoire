@@ -8,4 +8,16 @@ catalog:
   postcss: ^8.4.49
   tailwindcss: ^3.4.16
   typescript: 5.6.3
-  vite: ^7.0.0
+  vite: npm:@voidzero-dev/vite-plus-core@latest
+  vitest: npm:@voidzero-dev/vite-plus-test@latest
+  '@voidzero-dev/vite-plus': latest
+overrides:
+  vite: 'catalog:'
+  vitest: 'catalog:'
+peerDependencyRules:
+  allowAny:
+    - vite
+    - vitest
+  allowedVersions:
+    vite: '*'
+    vitest: '*'

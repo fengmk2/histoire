@@ -18,6 +18,7 @@
     "@vitejs/plugin-vue": "^5.2.1",
     "histoire": "workspace:*",
     "vite": "catalog:",
-    "vite-plugin-vuetify": "2.0.4"
+    "vite-plugin-vuetify": "2.0.4",
+    "@voidzero-dev/vite-plus": "catalog:"
   }
 }
