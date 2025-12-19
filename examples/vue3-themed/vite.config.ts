@@ -1,6 +1,6 @@
 import vue from '@vitejs/plugin-vue'
-import { defaultColors } from 'histoire'
 import { defineConfig } from '@voidzero-dev/vite-plus'
+import { defaultColors } from 'histoire'
 
 export default defineConfig({
   plugins: [

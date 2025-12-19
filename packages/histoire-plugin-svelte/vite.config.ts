@@ -1,7 +1,7 @@
 import { svelte } from '@sveltejs/vite-plugin-svelte'
+import { defineConfig } from '@voidzero-dev/vite-plus'
 import fs from 'fs-extra'
 import { globbySync } from 'globby'
-import { defineConfig } from '@voidzero-dev/vite-plus'
 import pkg from './package.json'
 
 export default defineConfig({

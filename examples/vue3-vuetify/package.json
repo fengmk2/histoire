@@ -16,9 +16,9 @@
   "devDependencies": {
     "@histoire/plugin-vue": "workspace:*",
     "@vitejs/plugin-vue": "^5.2.1",
+    "@voidzero-dev/vite-plus": "catalog:",
     "histoire": "workspace:*",
     "vite": "catalog:",
-    "vite-plugin-vuetify": "2.0.4",
-    "@voidzero-dev/vite-plus": "catalog:"
+    "vite-plugin-vuetify": "2.0.4"
   }
 }

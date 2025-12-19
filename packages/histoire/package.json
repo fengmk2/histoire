@@ -79,11 +79,11 @@
   "devDependencies": {
     "@types/fs-extra": "^11.0.4",
     "@types/node": "^22.10.1",
+    "@voidzero-dev/vite-plus": "catalog:",
     "esbuild": "^0.24.0",
     "rollup": "^4.28.0",
     "typescript": "catalog:",
     "vite": "catalog:",
-    "vitest": "catalog:",
-    "@voidzero-dev/vite-plus": "catalog:"
+    "vitest": "catalog:"
   }
 }

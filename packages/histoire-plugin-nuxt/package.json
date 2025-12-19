@@ -41,9 +41,9 @@
   "devDependencies": {
     "@nuxt/schema": "^3.14.1592",
     "@types/node": "^22.10.1",
+    "@voidzero-dev/vite-plus": "catalog:",
     "histoire": "workspace:*",
     "typescript": "catalog:",
-    "vite": "catalog:",
-    "@voidzero-dev/vite-plus": "catalog:"
+    "vite": "catalog:"
   }
 }
