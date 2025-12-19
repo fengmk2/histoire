@@ -1,4 +1,4 @@
-import type { Plugin as VitePlugin } from 'vite'
+import type { Plugin as VitePlugin } from '@voidzero-dev/vite-plus'
 import type { Context } from '../context.js'
 import { resolve } from 'pathe'
 import { generateDocSearchData, generateTitleSearchData, getSearchDataJS } from '../search.js'

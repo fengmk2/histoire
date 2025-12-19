@@ -1,6 +1,6 @@
 import fs from 'node:fs'
 import { globbySync } from 'globby'
-import { defineConfig } from 'vite'
+import { defineConfig } from '@voidzero-dev/vite-plus'
 
 export default defineConfig({
   plugins: [

@@ -43,6 +43,7 @@
     "@types/node": "^22.10.1",
     "histoire": "workspace:*",
     "typescript": "catalog:",
-    "vite": "catalog:"
+    "vite": "catalog:",
+    "@voidzero-dev/vite-plus": "catalog:"
   }
 }

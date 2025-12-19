@@ -1,5 +1,5 @@
 import type { ServerStoryFile } from '@histoire/shared'
-import type { ViteDevServer } from 'vite'
+import type { ViteDevServer } from '@voidzero-dev/vite-plus'
 import type { FetchFunction, ResolveIdFunction } from 'vite-node'
 import type { Context } from '../context.js'
 import type { Payload, ReturnData } from './worker.js'

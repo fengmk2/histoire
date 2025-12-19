@@ -1,6 +1,6 @@
 import fs from 'fs-extra'
 import { globbySync } from 'globby'
-import { normalizePath } from 'vite'
+import { normalizePath } from '@voidzero-dev/vite-plus'
 
 function toDist(file) {
   return normalizePath(file).replace(/^src\//, 'dist/')

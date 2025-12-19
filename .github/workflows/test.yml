@@ -1,5 +1,8 @@
 name: Continuous tests
 
+env:
+  VP_TOKEN: ${{ secrets.VP_TOKEN }}
+
 on:
   push:
   pull_request:

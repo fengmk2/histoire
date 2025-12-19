@@ -39,8 +39,8 @@
   "scripts": {
     "build": "rimraf dist && tsc",
     "watch": "tsc -w --sourceMap",
-    "test": "vitest run",
-    "test:dev": "vitest"
+    "test": "vite test run",
+    "test:dev": "vite test"
   },
   "peerDependencies": {
     "vite": "catalog:"
@@ -83,6 +83,7 @@
     "rollup": "^4.28.0",
     "typescript": "catalog:",
     "vite": "catalog:",
-    "vitest": "0.34.6"
+    "vitest": "catalog:",
+    "@voidzero-dev/vite-plus": "catalog:"
   }
 }

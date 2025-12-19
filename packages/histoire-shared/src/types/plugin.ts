@@ -2,7 +2,7 @@ import type chokidar from 'chokidar'
 import type fs from 'fs-extra'
 import type path from 'pathe'
 import type pc from 'picocolors'
-import type { InlineConfig as ViteInlineConfig, Plugin as VitePlugin } from 'vite'
+import type { InlineConfig as ViteInlineConfig, Plugin as VitePlugin } from '@voidzero-dev/vite-plus'
 import type { Awaitable } from '../type-utils.js'
 import type {
   PluginCommand,

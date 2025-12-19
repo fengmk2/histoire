@@ -1,5 +1,5 @@
 import type { ModuleLoader } from '@histoire/shared'
-import type { ViteDevServer } from 'vite'
+import type { ViteDevServer } from '@voidzero-dev/vite-plus'
 import { resolve } from 'pathe'
 import pc from 'picocolors'
 import { ViteNodeRunner } from 'vite-node/client'

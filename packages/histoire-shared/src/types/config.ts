@@ -2,7 +2,7 @@ import type MarkdownIt from 'markdown-it'
 import type {
   UserConfig as ViteConfig,
   ConfigEnv as ViteConfigEnv,
-} from 'vite'
+} from '@voidzero-dev/vite-plus'
 import type { Plugin } from './plugin.js'
 import type { ServerTreeFile, StoryProps } from './story.js'
 
