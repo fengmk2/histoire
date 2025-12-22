@@ -9,8 +9,8 @@
     ],
     "baseUrl": ".",
     "rootDir": "src",
-    "module": "ESNext",
-    "moduleResolution": "node",
+    "module": "NodeNext",
+    "moduleResolution": "NodeNext",
     "resolveJsonModule": true,
     "types": [
       "node"
