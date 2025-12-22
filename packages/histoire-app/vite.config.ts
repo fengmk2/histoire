@@ -1,7 +1,7 @@
 import vue from '@vitejs/plugin-vue'
+import { defineConfig } from '@voidzero-dev/vite-plus'
 import fs from 'fs-extra'
 import { globbySync } from 'globby'
-import { defineConfig } from 'vite'
 
 export default defineConfig({
   plugins: [

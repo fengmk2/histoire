@@ -1,5 +1,5 @@
 import type { ServerStoryFile } from '@histoire/shared'
-import { describe, expect, it } from 'vitest'
+import { describe, expect, it } from '@voidzero-dev/vite-plus/test'
 import { getDefaultConfig } from '../config.js'
 import { makeTree } from '../tree.js'
 

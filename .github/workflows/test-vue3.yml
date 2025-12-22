@@ -11,6 +11,7 @@ concurrency:
 
 env:
   dir: ./examples/vue3
+  VP_TOKEN: ${{ secrets.VP_TOKEN }}
 
 jobs:
   # build:

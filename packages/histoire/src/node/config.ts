@@ -7,14 +7,14 @@ import type {
 import type { Context } from './context.js'
 import fs from 'node:fs'
 import { fileURLToPath } from 'node:url'
+import {
+  mergeConfig as mergeViteConfig,
+  resolveConfig as resolveViteConfig,
+} from '@voidzero-dev/vite-plus'
 import { createDefu } from 'defu'
 import { createJiti } from 'jiti'
 import path from 'pathe'
 import pc from 'picocolors'
-import {
-  mergeConfig as mergeViteConfig,
-  resolveConfig as resolveViteConfig,
-} from 'vite'
 import { tailwindTokens } from './builtin-plugins/tailwind-tokens.js'
 import { vanillaSupport } from './builtin-plugins/vanilla-support/plugin.js'
 import { defaultColors } from './colors.js'
@@ -366,7 +366,7 @@ export function defineConfig(config: Partial<HistoireConfig>) {
   return config
 }
 
-declare module 'vite' {
+declare module '@voidzero-dev/vite-plus' {
   interface UserConfig {
     /**
      * Histoire configuration

@@ -3,22 +3,22 @@ import type {
   ChangeViteConfigCallback,
   PreviewStoryCallback,
 } from '@histoire/shared'
-import type { RollupOutput } from 'rollup'
 import type {
   InlineConfig as ViteInlineConfig,
   Plugin as VitePlugin,
-} from 'vite'
+} from '@voidzero-dev/vite-plus'
+import type { RollupOutput } from 'rollup'
 import type { Context } from './context.js'
 import { performance } from 'node:perf_hooks'
-import fs from 'fs-extra'
-import { lookup as lookupMime } from 'mrmime'
-import { join } from 'pathe'
-import pc from 'picocolors'
 import {
   createServer as createViteServer,
   mergeConfig as mergeViteConfig,
   build as viteBuild,
-} from 'vite'
+} from '@voidzero-dev/vite-plus'
+import fs from 'fs-extra'
+import { lookup as lookupMime } from 'mrmime'
+import { join } from 'pathe'
+import pc from 'picocolors'
 import { APP_PATH } from './alias.js'
 import { getSerializedStoryData } from './build-serialize.js'
 import { useCollectStories } from './collect/index.js'

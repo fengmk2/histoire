@@ -6,8 +6,8 @@ import type {
   ServerMarkdownFile,
   ServerStoryFile,
 } from '@histoire/shared'
-import type { ResolvedConfig } from 'vite'
-import { resolveConfig as resolveViteConfig } from 'vite'
+import type { ResolvedConfig } from '@voidzero-dev/vite-plus'
+import { resolveConfig as resolveViteConfig } from '@voidzero-dev/vite-plus'
 import { processConfig, resolveConfig } from './config.js'
 import { mergeHistoireViteConfig } from './vite.js'
 

@@ -2,7 +2,7 @@
 
 import { HstSvelte } from '@histoire/plugin-svelte'
 import { sveltekit } from '@sveltejs/kit/vite'
-import { defineConfig } from 'vite'
+import { defineConfig } from '@voidzero-dev/vite-plus'
 
 export default defineConfig({
   plugins: [

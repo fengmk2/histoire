@@ -25,6 +25,7 @@
     "@histoire/plugin-vue": "workspace:*",
     "@histoire/vendors": "workspace:*",
     "@vitejs/plugin-vue": "^5.2.1",
+    "@voidzero-dev/vite-plus": "catalog:",
     "cypress": "^13.16.1",
     "globby": "^14.0.2",
     "histoire": "workspace:*",
