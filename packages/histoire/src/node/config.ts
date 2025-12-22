@@ -366,7 +366,7 @@ export function defineConfig(config: Partial<HistoireConfig>) {
   return config
 }
 
-declare module 'vite' {
+declare module '@voidzero-dev/vite-plus' {
   interface UserConfig {
     /**
      * Histoire configuration
